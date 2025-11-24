@@ -1,0 +1,21 @@
+Azure Virtual Network & Security Configuration
+
+This project demonstrates the design and deployment of a secure Azure Virtual Network (VNet) environment using industry-standard cloud security practices. It includes multiple subnets, virtual machines, Network Security Groups (NSGs), and custom traffic rules to ensure controlled communication and minimal exposure to the public internet.
+
+Key Features
+
+Secure Azure VNet with segmented subnets for workload separation
+
+VM-to-VM communication enabled using ICMP
+
+RDP access configured through restricted NSG rules
+
+Internet exposure minimized through isolation and controlled inbound/outbound policies
+
+Custom routing and NSG rules for improved subnet-level security
+
+Fully documented architecture, steps, and configurations
+
+Tech Stack
+
+Azure VNet • Subnets • NSGs • Azure VMs • ICMP • RDP • Azure Portal • Cloud Networking
