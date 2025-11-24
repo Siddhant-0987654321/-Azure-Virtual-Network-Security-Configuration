@@ -1,0 +1,28 @@
+                   +-----------------------------+
+                   |        Client System        |
+                   |   (RDP to Windows VM)       |
+                   +--------------+--------------+
+                                  |
+                                  |  RDP (Port 3389)
+                                  v
+                 +----------------------------------------+
+                 |           Azure Virtual Network        |
+                 |                 (VNet)                 |
+                 +------------------+---------------------+
+                                  |
+         ---------------------------------------------------------
+         |                                                       |
+         v                                                       v
++-----------------------+                           +-----------------------+
+|     Subnet-1          |                           |      Subnet-2         |
+|  (Windows Server VM)  |<----- ICMP Ping ------>    |   (Linux/Client VM)  |
++----------+------------+                           +-----------+-----------+
+           |                                                        |
+           | NSG-Subnet1                                           | NSG-Subnet2
+           | Allow: RDP (Client IP), ICMP                          | Allow: ICMP
+           | Deny: All Unknown Traffic                              | Deny: All Unknown Traffic
+           v                                                        v
+      +---------+                                             +----------+
+      |  NSG1   |                                             |   NSG2   |
+      +---------+                                             +----------+
+
